@@ -1,6 +1,5 @@
-package Day2;
-
 import java.util.*;
+
 public class HotelRoomTarif {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
@@ -45,7 +44,7 @@ public class HotelRoomTarif {
         }
 
         if(breakfast){
-            rate = rate + 350;
+            rate += rate + 350;
         }
 
         double total = rate * nights;

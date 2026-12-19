@@ -1,6 +1,5 @@
-package Day2;
+import java.util.Scanner;
 
-import java.util.*;
 public class ThreeFactor {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);

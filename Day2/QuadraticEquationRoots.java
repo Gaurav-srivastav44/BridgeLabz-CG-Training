@@ -1,5 +1,3 @@
-package Day2;
-
 import java.util.*;
 
 public class QuadraticEquationRoots {
